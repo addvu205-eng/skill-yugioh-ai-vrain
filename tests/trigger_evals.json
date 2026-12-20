@@ -1,0 +1,146 @@
+[
+  {
+    "skill": "storm-access",
+    "prompt": "Incremental tuning stalls. Transform stalled coding prompts into measurable multi-stage breakthrough plans."
+  },
+  {
+    "skill": "storm-access",
+    "prompt": "Break a compiler speed objective into independently testable stages with a baseline and target."
+  },
+  {
+    "skill": "code-talker-alive",
+    "prompt": "Design resilient recovery pipelines with fallback paths, circuit breakers and hot swaps."
+  },
+  {
+    "skill": "code-talker-alive",
+    "prompt": "A dependency outage needs failover and rollback. Design a circuit breaker recovery pipeline."
+  },
+  {
+    "skill": "three-effects",
+    "prompt": "Resolve architectural choices with a three-option tradeoff matrix comparing latency, simplicity and durability."
+  },
+  {
+    "skill": "three-effects",
+    "prompt": "Compare three storage designs against latency, simplicity and durability before coding."
+  },
+  {
+    "skill": "burning-draw",
+    "prompt": "Investigate unknown root causes through focused context harvesting when evidence is sparse."
+  },
+  {
+    "skill": "burning-draw",
+    "prompt": "The time budget is limited. Reproduce a symptom and rank root cause hypotheses from logs."
+  },
+  {
+    "skill": "salamangreat-reincarnation",
+    "prompt": "Rebuild a deteriorated module from a clean implementation while preserving external contracts."
+  },
+  {
+    "skill": "salamangreat-reincarnation",
+    "prompt": "Replace serializer internals with a clean implementation and preserve external contracts."
+  },
+  {
+    "skill": "borreload-detonation",
+    "prompt": "Remove dead code, redundant abstractions and unnecessary dependencies through behavior-preserving subtraction."
+  },
+  {
+    "skill": "borreload-detonation",
+    "prompt": "Delete unreachable code and redundant wrappers while measuring dependency reduction."
+  },
+  {
+    "skill": "rokket-reload",
+    "prompt": "Replace brittle patches with a minimal clean module when repeated local fixes produce regressions."
+  },
+  {
+    "skill": "rokket-reload",
+    "prompt": "Repeated patches break a parser. Replace brittle patches with a minimal clean module."
+  },
+  {
+    "skill": "anti-glare-shield",
+    "prompt": "Threat model untrusted inputs and harden security boundaries against adversarial requests and injection."
+  },
+  {
+    "skill": "anti-glare-shield",
+    "prompt": "Identify attacker capabilities and test malicious inputs at security boundaries."
+  },
+  {
+    "skill": "trickstar-gig",
+    "prompt": "Optimize measured performance incrementally across query counts, allocations, bundle size and cold starts."
+  },
+  {
+    "skill": "trickstar-gig",
+    "prompt": "Benchmark query counts and allocations after each incremental performance optimization."
+  },
+  {
+    "skill": "marincess-transcend",
+    "prompt": "Improve API ergonomics and developer experience through clearer errors and discoverability."
+  },
+  {
+    "skill": "marincess-transcend",
+    "prompt": "Improve SDK ergonomics with clearer validation errors and discoverable API interfaces."
+  },
+  {
+    "skill": "dinowrestle-revolution",
+    "prompt": "Stress test systems with bounded load, fuzzing and fault injection to identify breaking points."
+  },
+  {
+    "skill": "dinowrestle-revolution",
+    "prompt": "Run bounded load stress tests and fuzzing to measure system breaking points."
+  },
+  {
+    "skill": "goukis-comeback",
+    "prompt": "Triage production incidents, contain blast radius and stabilize service with a documented recovery plan."
+  },
+  {
+    "skill": "goukis-comeback",
+    "prompt": "A production incident needs triage, blast radius containment and service stabilization."
+  },
+  {
+    "skill": "personal-spoofing",
+    "prompt": "Make tests deterministic with controlled clocks, network doubles, mocks and reproducible fault injection."
+  },
+  {
+    "skill": "personal-spoofing",
+    "prompt": "Inject a controlled clock and network doubles to make tests deterministic."
+  },
+  {
+    "skill": "altergeist-preparations",
+    "prompt": "Diagnose elusive bugs using targeted observability, structured logs and minimal reproductions."
+  },
+  {
+    "skill": "altergeist-preparations",
+    "prompt": "Trace the first divergence with structured logs and a minimal reproduction of an elusive bug."
+  },
+  {
+    "skill": "the-mother-tree-sees-all",
+    "prompt": "Verify implicit system invariants using property tests, state models or formal checks and counterexamples."
+  },
+  {
+    "skill": "the-mother-tree-sees-all",
+    "prompt": "Encode system invariants in property tests and search for counterexamples."
+  },
+  {
+    "skill": "sunavalon-luxuriance",
+    "prompt": "Design fault-absorbing services with backpressure, idempotency, rate limits and graceful degradation under overload."
+  },
+  {
+    "skill": "sunavalon-luxuriance",
+    "prompt": "Prevent overload with backpressure, idempotency and bounded rate limits."
+  },
+  {
+    "skill": "tindangle-gate",
+    "prompt": "Enforce least privilege through sandbox boundaries, secret isolation and explicit access-control gates."
+  },
+  {
+    "skill": "tindangle-gate",
+    "prompt": "Restrict sandbox filesystem permissions and isolate secrets with least privilege access controls."
+  },
+  {
+    "skill": "isometric-inferno",
+    "prompt": "Audit specifications before coding to reveal hidden assumptions, ambiguous requirements and silent edge cases."
+  },
+  {
+    "skill": "isometric-inferno",
+    "prompt": "Before coding, audit ambiguous requirements and enumerate hidden assumptions and edge cases."
+  }
+]

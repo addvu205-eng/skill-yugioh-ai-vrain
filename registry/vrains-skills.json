@@ -1,0 +1,959 @@
+[
+  {
+    "id": "storm-access",
+    "canonical_name": "Storm Access",
+    "duelist": "Playmaker and Ai",
+    "alt_style": null,
+    "deck": "playmaker",
+    "tier": "flagship",
+    "path": "skills/playmaker/storm-access/SKILL.md"
+  },
+  {
+    "id": "code-talker-alive",
+    "canonical_name": "Code Talker Alive",
+    "duelist": "Playmaker and Ai",
+    "alt_style": null,
+    "deck": "playmaker",
+    "tier": "flagship",
+    "path": "skills/playmaker/code-talker-alive/SKILL.md"
+  },
+  {
+    "id": "three-effects",
+    "canonical_name": "Three Effects!",
+    "duelist": "Playmaker and Ai",
+    "alt_style": null,
+    "deck": "playmaker",
+    "tier": "flagship",
+    "path": "skills/playmaker/three-effects/SKILL.md"
+  },
+  {
+    "id": "burning-draw",
+    "canonical_name": "Burning Draw",
+    "duelist": "Soulburner",
+    "alt_style": null,
+    "deck": "soulburner",
+    "tier": "flagship",
+    "path": "skills/soulburner/burning-draw/SKILL.md"
+  },
+  {
+    "id": "salamangreat-reincarnation",
+    "canonical_name": "Salamangreat Reincarnation",
+    "duelist": "Soulburner",
+    "alt_style": null,
+    "deck": "soulburner",
+    "tier": "flagship",
+    "path": "skills/soulburner/salamangreat-reincarnation/SKILL.md"
+  },
+  {
+    "id": "borreload-detonation",
+    "canonical_name": "Borreload Detonation",
+    "duelist": "Varis / Revolver",
+    "alt_style": "Varis (1st Avatar)",
+    "deck": "varis",
+    "tier": "flagship",
+    "path": "skills/varis/borreload-detonation/SKILL.md"
+  },
+  {
+    "id": "rokket-reload",
+    "canonical_name": "Rokket Reload",
+    "duelist": "Varis / Revolver",
+    "alt_style": null,
+    "deck": "varis",
+    "tier": "flagship",
+    "path": "skills/varis/rokket-reload/SKILL.md"
+  },
+  {
+    "id": "anti-glare-shield",
+    "canonical_name": "Anti-Glare Shield",
+    "duelist": "Varis / Revolver",
+    "alt_style": null,
+    "deck": "varis",
+    "tier": "flagship",
+    "path": "skills/varis/anti-glare-shield/SKILL.md"
+  },
+  {
+    "id": "trickstar-gig",
+    "canonical_name": "Trickstar Gig",
+    "duelist": "Blue Angel",
+    "alt_style": null,
+    "deck": "blue-angel",
+    "tier": "flagship",
+    "path": "skills/blue-angel/trickstar-gig/SKILL.md"
+  },
+  {
+    "id": "marincess-transcend",
+    "canonical_name": "Marincess Transcend",
+    "duelist": "Blue Angel",
+    "alt_style": null,
+    "deck": "blue-angel",
+    "tier": "flagship",
+    "path": "skills/blue-angel/marincess-transcend/SKILL.md"
+  },
+  {
+    "id": "dinowrestle-revolution",
+    "canonical_name": "Dinowrestle Revolution",
+    "duelist": "The Gore / Go Onizuka",
+    "alt_style": null,
+    "deck": "the-gore",
+    "tier": "flagship",
+    "path": "skills/the-gore/dinowrestle-revolution/SKILL.md"
+  },
+  {
+    "id": "goukis-comeback",
+    "canonical_name": "Gouki's Comeback",
+    "duelist": "The Gore / Go Onizuka",
+    "alt_style": null,
+    "deck": "the-gore",
+    "tier": "flagship",
+    "path": "skills/the-gore/goukis-comeback/SKILL.md"
+  },
+  {
+    "id": "personal-spoofing",
+    "canonical_name": "Personal Spoofing",
+    "duelist": "Ghost Gal / Ghost Girl",
+    "alt_style": null,
+    "deck": "ghost-gal",
+    "tier": "flagship",
+    "path": "skills/ghost-gal/personal-spoofing/SKILL.md"
+  },
+  {
+    "id": "altergeist-preparations",
+    "canonical_name": "Altergeist Preparations",
+    "duelist": "Ghost Gal / Ghost Girl",
+    "alt_style": null,
+    "deck": "ghost-gal",
+    "tier": "flagship",
+    "path": "skills/ghost-gal/altergeist-preparations/SKILL.md"
+  },
+  {
+    "id": "the-mother-tree-sees-all",
+    "canonical_name": "The Mother Tree Sees All",
+    "duelist": "Spectre",
+    "alt_style": null,
+    "deck": "spectre",
+    "tier": "flagship",
+    "path": "skills/spectre/the-mother-tree-sees-all/SKILL.md"
+  },
+  {
+    "id": "sunavalon-luxuriance",
+    "canonical_name": "Sunavalon Luxuriance",
+    "duelist": "Spectre",
+    "alt_style": null,
+    "deck": "spectre",
+    "tier": "flagship",
+    "path": "skills/spectre/sunavalon-luxuriance/SKILL.md"
+  },
+  {
+    "id": "tindangle-gate",
+    "canonical_name": "Tindangle Gate",
+    "duelist": "Akira Zaizen",
+    "alt_style": null,
+    "deck": "akira-zaizen",
+    "tier": "flagship",
+    "path": "skills/akira-zaizen/tindangle-gate/SKILL.md"
+  },
+  {
+    "id": "isometric-inferno",
+    "canonical_name": "Isometric Inferno",
+    "duelist": "Akira Zaizen",
+    "alt_style": null,
+    "deck": "akira-zaizen",
+    "tier": "flagship",
+    "path": "skills/akira-zaizen/isometric-inferno/SKILL.md"
+  },
+  {
+    "id": "code-extended",
+    "canonical_name": "Code Extended",
+    "duelist": "Playmaker and Ai",
+    "alt_style": null,
+    "deck": "playmaker",
+    "tier": "preset",
+    "parent_flagship": "storm-access",
+    "activation_threshold": "A parser migration misses throughput goals",
+    "parameter_overrides": {
+      "focus": "Stage a migration from a legacy parser",
+      "activation": "A parser migration misses throughput goals"
+    },
+    "engineering_use_case": "Stage a migration from a legacy parser"
+  },
+  {
+    "id": "cynet-conversion",
+    "canonical_name": "Cynet Conversion",
+    "duelist": "Playmaker and Ai",
+    "alt_style": null,
+    "deck": "playmaker",
+    "tier": "preset",
+    "parent_flagship": "code-talker-alive",
+    "activation_threshold": "The primary search provider fails",
+    "parameter_overrides": {
+      "focus": "Switch to a backup search provider",
+      "activation": "The primary search provider fails"
+    },
+    "engineering_use_case": "Switch to a backup search provider"
+  },
+  {
+    "id": "cynet-extended",
+    "canonical_name": "Cynet Extended",
+    "duelist": "Playmaker and Ai",
+    "alt_style": null,
+    "deck": "playmaker",
+    "tier": "preset",
+    "parent_flagship": "storm-access",
+    "activation_threshold": "Build time exceeds its target",
+    "parameter_overrides": {
+      "focus": "Break a build acceleration project into experiments",
+      "activation": "Build time exceeds its target"
+    },
+    "engineering_use_case": "Break a build acceleration project into experiments"
+  },
+  {
+    "id": "darkfluid-link",
+    "canonical_name": "Darkfluid Link",
+    "duelist": "Playmaker and Ai",
+    "alt_style": null,
+    "deck": "playmaker",
+    "tier": "preset",
+    "parent_flagship": "code-talker-alive",
+    "activation_threshold": "A dependency outage blocks requests",
+    "parameter_overrides": {
+      "focus": "Fail over a service dependency",
+      "activation": "A dependency outage blocks requests"
+    },
+    "engineering_use_case": "Fail over a service dependency"
+  },
+  {
+    "id": "destiny-draw-shape-the-future",
+    "canonical_name": "Destiny Draw: Shape the Future",
+    "duelist": "Playmaker and Ai",
+    "alt_style": null,
+    "deck": "playmaker",
+    "tier": "preset",
+    "parent_flagship": "three-effects",
+    "activation_threshold": "Storage options have conflicting tradeoffs",
+    "parameter_overrides": {
+      "focus": "Choose a storage engine",
+      "activation": "Storage options have conflicting tradeoffs"
+    },
+    "engineering_use_case": "Choose a storage engine"
+  },
+  {
+    "id": "fusion-clockup",
+    "canonical_name": "Fusion Clockup",
+    "duelist": "Playmaker and Ai",
+    "alt_style": null,
+    "deck": "playmaker",
+    "tier": "preset",
+    "parent_flagship": "three-effects",
+    "activation_threshold": "Scheduler latency and complexity conflict",
+    "parameter_overrides": {
+      "focus": "Choose a scheduling strategy",
+      "activation": "Scheduler latency and complexity conflict"
+    },
+    "engineering_use_case": "Choose a scheduling strategy"
+  },
+  {
+    "id": "neostorm-exceed",
+    "canonical_name": "Neostorm eXceed",
+    "duelist": "Playmaker and Ai",
+    "alt_style": null,
+    "deck": "playmaker",
+    "tier": "preset",
+    "parent_flagship": "storm-access",
+    "activation_threshold": "Incremental compiler tuning stalls",
+    "parameter_overrides": {
+      "focus": "Plan a compiler performance breakthrough",
+      "activation": "Incremental compiler tuning stalls"
+    },
+    "engineering_use_case": "Plan a compiler performance breakthrough"
+  },
+  {
+    "id": "synchron-quantum",
+    "canonical_name": "Synchron Quantum",
+    "duelist": "Playmaker and Ai",
+    "alt_style": null,
+    "deck": "playmaker",
+    "tier": "preset",
+    "parent_flagship": "three-effects",
+    "activation_threshold": "Replication designs need comparison",
+    "parameter_overrides": {
+      "focus": "Choose a synchronization design",
+      "activation": "Replication designs need comparison"
+    },
+    "engineering_use_case": "Choose a synchronization design"
+  },
+  {
+    "id": "a-burning-roar",
+    "canonical_name": "A Burning Roar",
+    "duelist": "Soulburner",
+    "alt_style": null,
+    "deck": "soulburner",
+    "tier": "preset",
+    "parent_flagship": "burning-draw",
+    "activation_threshold": "Build failures lack a clear cause",
+    "parameter_overrides": {
+      "focus": "Trace intermittent build failures",
+      "activation": "Build failures lack a clear cause"
+    },
+    "engineering_use_case": "Trace intermittent build failures"
+  },
+  {
+    "id": "double-transcendence",
+    "canonical_name": "Double Transcendence",
+    "duelist": "Soulburner",
+    "alt_style": null,
+    "deck": "soulburner",
+    "tier": "preset",
+    "parent_flagship": "salamangreat-reincarnation",
+    "activation_threshold": "Serializer internals are brittle",
+    "parameter_overrides": {
+      "focus": "Replace a serializer behind its interface",
+      "activation": "Serializer internals are brittle"
+    },
+    "engineering_use_case": "Replace a serializer behind its interface"
+  },
+  {
+    "id": "link-fireraze",
+    "canonical_name": "Link Fireraze",
+    "duelist": "Soulburner",
+    "alt_style": null,
+    "deck": "soulburner",
+    "tier": "preset",
+    "parent_flagship": "burning-draw",
+    "activation_threshold": "Request latency has unexplained spikes",
+    "parameter_overrides": {
+      "focus": "Trace a slow request",
+      "activation": "Request latency has unexplained spikes"
+    },
+    "engineering_use_case": "Trace a slow request"
+  },
+  {
+    "id": "rise-from-the-valley-of-flames",
+    "canonical_name": "Rise from the Valley of Flames",
+    "duelist": "Soulburner",
+    "alt_style": null,
+    "deck": "soulburner",
+    "tier": "preset",
+    "parent_flagship": "salamangreat-reincarnation",
+    "activation_threshold": "Parser patches obscure its contract",
+    "parameter_overrides": {
+      "focus": "Rebuild a legacy parser",
+      "activation": "Parser patches obscure its contract"
+    },
+    "engineering_use_case": "Rebuild a legacy parser"
+  },
+  {
+    "id": "salamangreat-booster",
+    "canonical_name": "Salamangreat Booster",
+    "duelist": "Soulburner",
+    "alt_style": null,
+    "deck": "soulburner",
+    "tier": "preset",
+    "parent_flagship": "burning-draw",
+    "activation_threshold": "Cache hit rates unexpectedly fall",
+    "parameter_overrides": {
+      "focus": "Investigate a cache regression",
+      "activation": "Cache hit rates unexpectedly fall"
+    },
+    "engineering_use_case": "Investigate a cache regression"
+  },
+  {
+    "id": "soulburning-link",
+    "canonical_name": "Soulburning Link",
+    "duelist": "Soulburner",
+    "alt_style": "Soulburner and Flame",
+    "deck": "soulburner",
+    "tier": "preset",
+    "parent_flagship": "burning-draw",
+    "activation_threshold": "Errors span multiple services",
+    "parameter_overrides": {
+      "focus": "Trace cross-service errors",
+      "activation": "Errors span multiple services"
+    },
+    "engineering_use_case": "Trace cross-service errors"
+  },
+  {
+    "id": "awakened-reincarnation-power",
+    "canonical_name": "Awakened Reincarnation Power",
+    "duelist": "Soulburner",
+    "alt_style": "Soulburner and Flame",
+    "deck": "soulburner",
+    "tier": "preset",
+    "parent_flagship": "salamangreat-reincarnation",
+    "activation_threshold": "An adapter has incompatible internals",
+    "parameter_overrides": {
+      "focus": "Replace an obsolete adapter",
+      "activation": "An adapter has incompatible internals"
+    },
+    "engineering_use_case": "Replace an obsolete adapter"
+  },
+  {
+    "id": "burning-awakening",
+    "canonical_name": "Burning Awakening",
+    "duelist": "Soulburner",
+    "alt_style": "Soulburner and Flame",
+    "deck": "soulburner",
+    "tier": "preset",
+    "parent_flagship": "burning-draw",
+    "activation_threshold": "A deployment fails without clear diagnostics",
+    "parameter_overrides": {
+      "focus": "Investigate a failing deployment",
+      "activation": "A deployment fails without clear diagnostics"
+    },
+    "engineering_use_case": "Investigate a failing deployment"
+  },
+  {
+    "id": "ignis-soul",
+    "canonical_name": "Ignis Soul",
+    "duelist": "Soulburner",
+    "alt_style": "Soulburner and Flame",
+    "deck": "soulburner",
+    "tier": "preset",
+    "parent_flagship": "salamangreat-reincarnation",
+    "activation_threshold": "Configuration handling has deteriorated",
+    "parameter_overrides": {
+      "focus": "Rebuild a configuration loader",
+      "activation": "Configuration handling has deteriorated"
+    },
+    "engineering_use_case": "Rebuild a configuration loader"
+  },
+  {
+    "id": "storm-access-varis",
+    "canonical_name": "Storm Access (Varis)",
+    "duelist": "Varis / Revolver",
+    "alt_style": null,
+    "deck": "varis",
+    "tier": "preset",
+    "parent_flagship": "rokket-reload",
+    "activation_threshold": "Parser patches repeatedly break tests",
+    "parameter_overrides": {
+      "focus": "Replace a patch-heavy parser",
+      "activation": "Parser patches repeatedly break tests"
+    },
+    "engineering_use_case": "Replace a patch-heavy parser"
+  },
+  {
+    "id": "blasting-borrel",
+    "canonical_name": "Blasting Borrel",
+    "duelist": "Varis / Revolver",
+    "alt_style": null,
+    "deck": "varis",
+    "tier": "preset",
+    "parent_flagship": "borreload-detonation",
+    "activation_threshold": "The build contains unused steps",
+    "parameter_overrides": {
+      "focus": "Remove obsolete build steps",
+      "activation": "The build contains unused steps"
+    },
+    "engineering_use_case": "Remove obsolete build steps"
+  },
+  {
+    "id": "borrel-booster",
+    "canonical_name": "Borrel Booster",
+    "duelist": "Varis / Revolver",
+    "alt_style": null,
+    "deck": "varis",
+    "tier": "preset",
+    "parent_flagship": "rokket-reload",
+    "activation_threshold": "Retry patches interact unpredictably",
+    "parameter_overrides": {
+      "focus": "Replace a brittle retry helper",
+      "activation": "Retry patches interact unpredictably"
+    },
+    "engineering_use_case": "Replace a brittle retry helper"
+  },
+  {
+    "id": "borrel-launch",
+    "canonical_name": "Borrel Launch",
+    "duelist": "Varis / Revolver",
+    "alt_style": null,
+    "deck": "varis",
+    "tier": "preset",
+    "parent_flagship": "borreload-detonation",
+    "activation_threshold": "Dependency analysis finds unused packages",
+    "parameter_overrides": {
+      "focus": "Remove unused dependencies",
+      "activation": "Dependency analysis finds unused packages"
+    },
+    "engineering_use_case": "Remove unused dependencies"
+  },
+  {
+    "id": "borreload-link",
+    "canonical_name": "Borreload Link",
+    "duelist": "Varis / Revolver",
+    "alt_style": null,
+    "deck": "varis",
+    "tier": "preset",
+    "parent_flagship": "rokket-reload",
+    "activation_threshold": "Transport patches cause regressions",
+    "parameter_overrides": {
+      "focus": "Rebuild a minimal transport adapter",
+      "activation": "Transport patches cause regressions"
+    },
+    "engineering_use_case": "Rebuild a minimal transport adapter"
+  },
+  {
+    "id": "doom-ushering-gale",
+    "canonical_name": "Doom Ushering Gale",
+    "duelist": "Varis / Revolver",
+    "alt_style": null,
+    "deck": "varis",
+    "tier": "preset",
+    "parent_flagship": "anti-glare-shield",
+    "activation_threshold": "Requests contain untrusted fields",
+    "parameter_overrides": {
+      "focus": "Validate request boundaries",
+      "activation": "Requests contain untrusted fields"
+    },
+    "engineering_use_case": "Validate request boundaries"
+  },
+  {
+    "id": "in-the-name-of-the-hanoi",
+    "canonical_name": "In the Name of the Hanoi",
+    "duelist": "Varis / Revolver",
+    "alt_style": null,
+    "deck": "varis",
+    "tier": "preset",
+    "parent_flagship": "anti-glare-shield",
+    "activation_threshold": "An endpoint handles privileged actions",
+    "parameter_overrides": {
+      "focus": "Audit authorization checks",
+      "activation": "An endpoint handles privileged actions"
+    },
+    "engineering_use_case": "Audit authorization checks"
+  },
+  {
+    "id": "might-of-the-hanoi",
+    "canonical_name": "Might of the Hanoi",
+    "duelist": "Varis / Revolver",
+    "alt_style": null,
+    "deck": "varis",
+    "tier": "preset",
+    "parent_flagship": "anti-glare-shield",
+    "activation_threshold": "Tenant data crosses trust boundaries",
+    "parameter_overrides": {
+      "focus": "Test tenant isolation",
+      "activation": "Tenant data crosses trust boundaries"
+    },
+    "engineering_use_case": "Test tenant isolation"
+  },
+  {
+    "id": "transcending-strength",
+    "canonical_name": "Transcending Strength",
+    "duelist": "Varis / Revolver",
+    "alt_style": null,
+    "deck": "varis",
+    "tier": "preset",
+    "parent_flagship": "borreload-detonation",
+    "activation_threshold": "Wrapper layers duplicate behavior",
+    "parameter_overrides": {
+      "focus": "Remove redundant wrappers",
+      "activation": "Wrapper layers duplicate behavior"
+    },
+    "engineering_use_case": "Remove redundant wrappers"
+  },
+  {
+    "id": "tuning-rokket",
+    "canonical_name": "Tuning Rokket",
+    "duelist": "Varis / Revolver",
+    "alt_style": null,
+    "deck": "varis",
+    "tier": "preset",
+    "parent_flagship": "rokket-reload",
+    "activation_threshold": "Parser workarounds conflict",
+    "parameter_overrides": {
+      "focus": "Replace a fragile configuration parser",
+      "activation": "Parser workarounds conflict"
+    },
+    "engineering_use_case": "Replace a fragile configuration parser"
+  },
+  {
+    "id": "destiny-draw-light-my-way",
+    "canonical_name": "Destiny Draw: Light My Way",
+    "duelist": "Varis / Revolver",
+    "alt_style": "Varis (1st Avatar)",
+    "deck": "varis",
+    "tier": "preset",
+    "parent_flagship": "anti-glare-shield",
+    "activation_threshold": "Tokens enter through external requests",
+    "parameter_overrides": {
+      "focus": "Review token handling",
+      "activation": "Tokens enter through external requests"
+    },
+    "engineering_use_case": "Review token handling"
+  },
+  {
+    "id": "everything-s-ready",
+    "canonical_name": "Everything's Ready!",
+    "duelist": "Blue Angel",
+    "alt_style": null,
+    "deck": "blue-angel",
+    "tier": "preset",
+    "parent_flagship": "trickstar-gig",
+    "activation_threshold": "Cold starts exceed budget",
+    "parameter_overrides": {
+      "focus": "Reduce cold start time",
+      "activation": "Cold starts exceed budget"
+    },
+    "engineering_use_case": "Reduce cold start time"
+  },
+  {
+    "id": "heart-creation",
+    "canonical_name": "Heart Creation",
+    "duelist": "Blue Angel",
+    "alt_style": null,
+    "deck": "blue-angel",
+    "tier": "preset",
+    "parent_flagship": "marincess-transcend",
+    "activation_threshold": "Users cannot interpret validation errors",
+    "parameter_overrides": {
+      "focus": "Clarify API validation errors",
+      "activation": "Users cannot interpret validation errors"
+    },
+    "engineering_use_case": "Clarify API validation errors"
+  },
+  {
+    "id": "holly-angel-trick",
+    "canonical_name": "Holly Angel Trick",
+    "duelist": "Blue Angel",
+    "alt_style": null,
+    "deck": "blue-angel",
+    "tier": "preset",
+    "parent_flagship": "trickstar-gig",
+    "activation_threshold": "List requests issue repeated queries",
+    "parameter_overrides": {
+      "focus": "Remove N+1 queries",
+      "activation": "List requests issue repeated queries"
+    },
+    "engineering_use_case": "Remove N+1 queries"
+  },
+  {
+    "id": "trickstar-trick",
+    "canonical_name": "Trickstar Trick",
+    "duelist": "Blue Angel",
+    "alt_style": null,
+    "deck": "blue-angel",
+    "tier": "preset",
+    "parent_flagship": "trickstar-gig",
+    "activation_threshold": "Profiling shows allocation pressure",
+    "parameter_overrides": {
+      "focus": "Reduce allocations in a hot loop",
+      "activation": "Profiling shows allocation pressure"
+    },
+    "engineering_use_case": "Reduce allocations in a hot loop"
+  },
+  {
+    "id": "trickstars-together",
+    "canonical_name": "Trickstars Together",
+    "duelist": "Blue Angel",
+    "alt_style": null,
+    "deck": "blue-angel",
+    "tier": "preset",
+    "parent_flagship": "marincess-transcend",
+    "activation_threshold": "Client setup requires repeated boilerplate",
+    "parameter_overrides": {
+      "focus": "Simplify a client workflow",
+      "activation": "Client setup requires repeated boilerplate"
+    },
+    "engineering_use_case": "Simplify a client workflow"
+  },
+  {
+    "id": "bravery-and-resolve-circuit",
+    "canonical_name": "Bravery and Resolve Circuit",
+    "duelist": "Blue Angel",
+    "alt_style": "Blue Gal",
+    "deck": "blue-angel",
+    "tier": "preset",
+    "parent_flagship": "trickstar-gig",
+    "activation_threshold": "A frontend bundle exceeds budget",
+    "parameter_overrides": {
+      "focus": "Reduce bundle size",
+      "activation": "A frontend bundle exceeds budget"
+    },
+    "engineering_use_case": "Reduce bundle size"
+  },
+  {
+    "id": "giving-it-my-all",
+    "canonical_name": "Giving It My All!",
+    "duelist": "Blue Angel",
+    "alt_style": "Blue Gal",
+    "deck": "blue-angel",
+    "tier": "preset",
+    "parent_flagship": "marincess-transcend",
+    "activation_threshold": "CLI users struggle to discover options",
+    "parameter_overrides": {
+      "focus": "Improve CLI help",
+      "activation": "CLI users struggle to discover options"
+    },
+    "engineering_use_case": "Improve CLI help"
+  },
+  {
+    "id": "destiny-draw-friendship-and-bonds",
+    "canonical_name": "Destiny Draw: Friendship and Bonds",
+    "duelist": "Blue Angel",
+    "alt_style": "Blue Maiden and Aqua",
+    "deck": "blue-angel",
+    "tier": "preset",
+    "parent_flagship": "marincess-transcend",
+    "activation_threshold": "SDK setup causes frequent errors",
+    "parameter_overrides": {
+      "focus": "Improve SDK onboarding",
+      "activation": "SDK setup causes frequent errors"
+    },
+    "engineering_use_case": "Improve SDK onboarding"
+  },
+  {
+    "id": "new-possibilities-for-me-and-aqua",
+    "canonical_name": "New Possibilities for Me and Aqua!",
+    "duelist": "Blue Angel",
+    "alt_style": "Blue Maiden and Aqua",
+    "deck": "blue-angel",
+    "tier": "preset",
+    "parent_flagship": "trickstar-gig",
+    "activation_threshold": "Repeated reads dominate latency",
+    "parameter_overrides": {
+      "focus": "Measure cache improvements",
+      "activation": "Repeated reads dominate latency"
+    },
+    "engineering_use_case": "Measure cache improvements"
+  },
+  {
+    "id": "fighting-spirit-of-the-avenger",
+    "canonical_name": "Fighting Spirit of the Avenger",
+    "duelist": "The Gore / Go Onizuka",
+    "alt_style": null,
+    "deck": "the-gore",
+    "tier": "preset",
+    "parent_flagship": "dinowrestle-revolution",
+    "activation_threshold": "Malformed inputs cause crashes",
+    "parameter_overrides": {
+      "focus": "Fuzz a parser",
+      "activation": "Malformed inputs cause crashes"
+    },
+    "engineering_use_case": "Fuzz a parser"
+  },
+  {
+    "id": "extra-heat-up",
+    "canonical_name": "Extra Heat-Up",
+    "duelist": "The Gore / Go Onizuka",
+    "alt_style": null,
+    "deck": "the-gore",
+    "tier": "preset",
+    "parent_flagship": "dinowrestle-revolution",
+    "activation_threshold": "Traffic growth threatens capacity",
+    "parameter_overrides": {
+      "focus": "Measure saturation under load",
+      "activation": "Traffic growth threatens capacity"
+    },
+    "engineering_use_case": "Measure saturation under load"
+  },
+  {
+    "id": "tag-change",
+    "canonical_name": "Tag Change",
+    "duelist": "The Gore / Go Onizuka",
+    "alt_style": null,
+    "deck": "the-gore",
+    "tier": "preset",
+    "parent_flagship": "goukis-comeback",
+    "activation_threshold": "A deployment raises error rates",
+    "parameter_overrides": {
+      "focus": "Contain a failing deployment",
+      "activation": "A deployment raises error rates"
+    },
+    "engineering_use_case": "Contain a failing deployment"
+  },
+  {
+    "id": "the-main-event-gouki",
+    "canonical_name": "The Main Event: Gouki",
+    "duelist": "The Gore / Go Onizuka",
+    "alt_style": null,
+    "deck": "the-gore",
+    "tier": "preset",
+    "parent_flagship": "goukis-comeback",
+    "activation_threshold": "An outage requires coordinated triage",
+    "parameter_overrides": {
+      "focus": "Coordinate incident recovery",
+      "activation": "An outage requires coordinated triage"
+    },
+    "engineering_use_case": "Coordinate incident recovery"
+  },
+  {
+    "id": "secret-cure",
+    "canonical_name": "Secret Cure",
+    "duelist": "Ghost Gal / Ghost Girl",
+    "alt_style": null,
+    "deck": "ghost-gal",
+    "tier": "preset",
+    "parent_flagship": "personal-spoofing",
+    "activation_threshold": "Tests depend on wall-clock time",
+    "parameter_overrides": {
+      "focus": "Freeze time in tests",
+      "activation": "Tests depend on wall-clock time"
+    },
+    "engineering_use_case": "Freeze time in tests"
+  },
+  {
+    "id": "altergeist-booster",
+    "canonical_name": "Altergeist Booster",
+    "duelist": "Ghost Gal / Ghost Girl",
+    "alt_style": null,
+    "deck": "ghost-gal",
+    "tier": "preset",
+    "parent_flagship": "personal-spoofing",
+    "activation_threshold": "Network tests are intermittent",
+    "parameter_overrides": {
+      "focus": "Simulate network failures",
+      "activation": "Network tests are intermittent"
+    },
+    "engineering_use_case": "Simulate network failures"
+  },
+  {
+    "id": "altergeist-overwrite",
+    "canonical_name": "Altergeist Overwrite",
+    "duelist": "Ghost Gal / Ghost Girl",
+    "alt_style": null,
+    "deck": "ghost-gal",
+    "tier": "preset",
+    "parent_flagship": "altergeist-preparations",
+    "activation_threshold": "State changes unexpectedly",
+    "parameter_overrides": {
+      "focus": "Trace corrupted state",
+      "activation": "State changes unexpectedly"
+    },
+    "engineering_use_case": "Trace corrupted state"
+  },
+  {
+    "id": "altergeist-trade",
+    "canonical_name": "Altergeist Trade",
+    "duelist": "Ghost Gal / Ghost Girl",
+    "alt_style": null,
+    "deck": "ghost-gal",
+    "tier": "preset",
+    "parent_flagship": "personal-spoofing",
+    "activation_threshold": "External responses vary across tests",
+    "parameter_overrides": {
+      "focus": "Inject deterministic service responses",
+      "activation": "External responses vary across tests"
+    },
+    "engineering_use_case": "Inject deterministic service responses"
+  },
+  {
+    "id": "ghosts-in-cyberspace",
+    "canonical_name": "Ghosts in Cyberspace",
+    "duelist": "Ghost Gal / Ghost Girl",
+    "alt_style": null,
+    "deck": "ghost-gal",
+    "tier": "preset",
+    "parent_flagship": "altergeist-preparations",
+    "activation_threshold": "Errors lack a clear origin",
+    "parameter_overrides": {
+      "focus": "Trace a distributed error",
+      "activation": "Errors lack a clear origin"
+    },
+    "engineering_use_case": "Trace a distributed error"
+  },
+  {
+    "id": "quick-emulatelf",
+    "canonical_name": "Quick-Emulatelf",
+    "duelist": "Ghost Gal / Ghost Girl",
+    "alt_style": null,
+    "deck": "ghost-gal",
+    "tier": "preset",
+    "parent_flagship": "altergeist-preparations",
+    "activation_threshold": "A bug only occurs in a large workflow",
+    "parameter_overrides": {
+      "focus": "Minimize a failing reproduction",
+      "activation": "A bug only occurs in a large workflow"
+    },
+    "engineering_use_case": "Minimize a failing reproduction"
+  },
+  {
+    "id": "can-t-you-reduce-my-lp",
+    "canonical_name": "Can't You Reduce My LP?",
+    "duelist": "Spectre",
+    "alt_style": null,
+    "deck": "spectre",
+    "tier": "preset",
+    "parent_flagship": "sunavalon-luxuriance",
+    "activation_threshold": "Queue growth exhausts memory",
+    "parameter_overrides": {
+      "focus": "Bound a work queue",
+      "activation": "Queue growth exhausts memory"
+    },
+    "engineering_use_case": "Bound a work queue"
+  },
+  {
+    "id": "sprouting-of-the-sacred-seed",
+    "canonical_name": "Sprouting of the Sacred Seed",
+    "duelist": "Spectre",
+    "alt_style": null,
+    "deck": "spectre",
+    "tier": "preset",
+    "parent_flagship": "the-mother-tree-sees-all",
+    "activation_threshold": "Transitions have undocumented constraints",
+    "parameter_overrides": {
+      "focus": "Check state transitions",
+      "activation": "Transitions have undocumented constraints"
+    },
+    "engineering_use_case": "Check state transitions"
+  },
+  {
+    "id": "sunavalon-mythos",
+    "canonical_name": "Sunavalon Mythos",
+    "duelist": "Spectre",
+    "alt_style": null,
+    "deck": "spectre",
+    "tier": "preset",
+    "parent_flagship": "the-mother-tree-sees-all",
+    "activation_threshold": "Balances must remain consistent",
+    "parameter_overrides": {
+      "focus": "Verify accounting properties",
+      "activation": "Balances must remain consistent"
+    },
+    "engineering_use_case": "Verify accounting properties"
+  },
+  {
+    "id": "a-duelist-of-your-talent-is-what-our-company-needs",
+    "canonical_name": "A Duelist of Your Talent Is What Our Company Needs",
+    "duelist": "Akira Zaizen",
+    "alt_style": null,
+    "deck": "akira-zaizen",
+    "tier": "preset",
+    "parent_flagship": "isometric-inferno",
+    "activation_threshold": "Feature requirements are ambiguous",
+    "parameter_overrides": {
+      "focus": "Audit a new feature specification",
+      "activation": "Feature requirements are ambiguous"
+    },
+    "engineering_use_case": "Audit a new feature specification"
+  },
+  {
+    "id": "hound-s-howling",
+    "canonical_name": "Hound's Howling",
+    "duelist": "Akira Zaizen",
+    "alt_style": null,
+    "deck": "akira-zaizen",
+    "tier": "preset",
+    "parent_flagship": "tindangle-gate",
+    "activation_threshold": "Build jobs access sensitive credentials",
+    "parameter_overrides": {
+      "focus": "Restrict build credentials",
+      "activation": "Build jobs access sensitive credentials"
+    },
+    "engineering_use_case": "Restrict build credentials"
+  },
+  {
+    "id": "looks-like-i-have-to-stop-you",
+    "canonical_name": "Looks Like I Have to Stop You",
+    "duelist": "Akira Zaizen",
+    "alt_style": null,
+    "deck": "akira-zaizen",
+    "tier": "preset",
+    "parent_flagship": "tindangle-gate",
+    "activation_threshold": "A tool requests broad filesystem access",
+    "parameter_overrides": {
+      "focus": "Limit filesystem access",
+      "activation": "A tool requests broad filesystem access"
+    },
+    "engineering_use_case": "Limit filesystem access"
+  }
+]

@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+work/
+outputs/
+.claude/
+.cursor/
+.agents/
+.gemini/
+installed-skills/
+skills-export/
