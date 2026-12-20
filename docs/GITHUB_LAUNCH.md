@@ -14,14 +14,14 @@ The first release includes 18 focused engineering skills, a 71-entry registry, a
 
 ## Publish
 
-Create an empty GitHub repository named skill-yugioh-ai first. Replace OWNER with your GitHub account or organization. Update the README badge with the same owner before committing.
+Create an empty GitHub repository named skill-yugioh-ai-vrain first. Replace OWNER with your GitHub account or organization. Update the README badge with the same owner before committing.
 
 ```sh
 git init
 git add .
-git commit -m "Release skill-yugioh-ai v1.0.0"
+git commit -m "Release skill-yugioh-ai-vrain v1.0.0"
 git branch -M main
-git remote add origin https://github.com/OWNER/skill-yugioh-ai.git
+git remote add origin https://github.com/OWNER/skill-yugioh-ai-vrain.git
 git push -u origin main
 git tag v1.0.0
 git push origin v1.0.0

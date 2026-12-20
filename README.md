@@ -1,8 +1,8 @@
-# skill-yugioh-ai
+# skill-yugioh-ai-vrain
 
 A compact engineering skill library inspired by Yu-Gi-Oh! VRAINS. Eighteen standalone skills and 53 parameterized presets cover the 71 names in the supplied catalog. Names serve as labels for testable engineering practices.
 
-[![CI](https://github.com/addvu205-eng/skill-yugioh-ai/actions/workflows/ci.yml/badge.svg)](https://github.com/addvu205-eng/skill-yugioh-ai/actions/workflows/ci.yml)
+[![CI](https://github.com/addvu205-eng/skill-yugioh-ai-vrain/actions/workflows/ci.yml/badge.svg)](https://github.com/addvu205-eng/skill-yugioh-ai-vrain/actions/workflows/ci.yml)
 
 ## Architecture
 
